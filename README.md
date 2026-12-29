@@ -1,10 +1,12 @@
 # Sitio web de Truly Nolen Honduras
 
-Una sola página estática: portada, clientes, carrusel de servicios, aplicación, sucursales, preguntas y pie. No necesita instalación; Vercel la publica con cada cambio en la rama principal.
+Sitio estático. No necesita instalación; Vercel lo publica con cada cambio en la rama principal.
 
-- `index.html`: contenido
-- `css/estilo.css`: diseño y colores
-- `js/sitio.js`: menú en celular y carrusel
+- `index.html`: página principal
+- `control-de-*.html`: una página por servicio (en la web se ven sin `.html`)
+- `404.html`: página de error
+- `css/estilo.css`, `js/sitio.js`: diseño, menú y carrusel
+- `sitemap.xml`, `robots.txt`, `vercel.json`: SEO, direcciones limpias y caché
 - `img/`, `fonts/`: imágenes y tipografía Figtree (licencia OFL)
 
-Los botones abren WhatsApp; el número está en los enlaces `wa.me` de `index.html`. Si cambia el dominio, actualiza `og:url` y `og:image`.
+Al cambiar de dominio, reemplaza `https://trulynolen.vercel.app` en todos los `.html`, en `sitemap.xml` y en `robots.txt`.

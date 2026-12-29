@@ -6,7 +6,9 @@ nav.addEventListener('click', () => alternar(false));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') alternar(false); });
 
 // Carrusel de servicios: las flechas avanzan las tarjetas visibles
-const carrusel = document.querySelector('.carrusel'), flechas = document.querySelectorAll('.flechas button');
+const carrusel = document.querySelector('.carrusel');
+if (carrusel) {
+const flechas = document.querySelectorAll('.flechas button');
 const suave = matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth';
 const paso = () => carrusel.children[1].offsetLeft - carrusel.children[0].offsetLeft;
 flechas.forEach(b => b.addEventListener('click', () => {
@@ -20,3 +22,4 @@ const estado = () => {
 carrusel.addEventListener('scroll', estado, { passive: true });
 addEventListener('resize', estado);
 estado();
+}
