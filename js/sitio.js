@@ -1,3 +1,6 @@
+// Año del copyright
+document.querySelector('#anio').textContent = new Date().getFullYear();
+
 // Menú en celular
 const menu = document.querySelector('.menu'), nav = document.querySelector('#nav');
 const alternar = abierto => { nav.classList.toggle('abierto', abierto); menu.setAttribute('aria-expanded', abierto); };
