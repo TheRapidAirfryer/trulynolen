@@ -9,4 +9,4 @@ Sitio estático. No necesita instalación; Vercel lo publica con cada cambio en 
 - `sitemap.xml`, `robots.txt`, `vercel.json`: SEO, direcciones limpias y caché
 - `img/`, `fonts/`: imágenes y tipografía Figtree (licencia OFL)
 
-Al cambiar de dominio, reemplaza `https://trulynolen.vercel.app` en todos los `.html`, en `sitemap.xml` y en `robots.txt`.
+Al cambiar de dominio, reemplaza `https://www.trulynolenhonduras.com` en todos los `.html`, en `sitemap.xml` y en `robots.txt`.

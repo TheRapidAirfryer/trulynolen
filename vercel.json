@@ -3,6 +3,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "trulynolen.vercel.app"
+        }
+      ],
+      "destination": "https://www.trulynolenhonduras.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/services",
       "destination": "/#servicios",
       "permanent": true
