@@ -2,9 +2,7 @@
 @font-face{font-family:"Figtree";src:url(/fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
 :root{--r:#e2231a;--y:#ffe100;--n0:#1a1a1a;--gris:#55534f;color-scheme:light}
 /* Íconos */
-:root{--access:url(/img/icono-access.webp)}
 :root{--ant:url(/img/icono-ant.webp)}
-:root{--bell:url(/img/icono-bell.webp)}
 :root{--lupa:url(/img/icono-lupa.webp)}
 :root{--mite:url(/img/icono-mite.webp)}
 :root{--mosquito:url(/img/icono-mosquito.webp)}
@@ -12,8 +10,6 @@
 :root{--roach1:url(/img/icono-roach1.webp)}
 :root{--snake:url(/img/icono-snake.webp)}
 :root{--spider:url(/img/icono-spider.webp)}
-:root{--star:url(/img/icono-star.webp)}
-:root{--user:url(/img/icono-user.webp)}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
 body{margin:0;background:#fff;color:#141414;font:400 17px/1.5 "Figtree",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}img{display:block;max-width:100%;height:auto}a{color:inherit;text-decoration:none}
@@ -59,7 +55,7 @@ header nav{display:flex;gap:30px;margin:0 auto;font-weight:600;font-size:16px}he
 .app{position:relative;background:var(--y);margin-top:clamp(72px,9vw,120px);padding-block:clamp(56px,6vw,88px);overflow:hidden;isolation:isolate}.app::before{content:"TRULY NOLEN"/"";position:absolute;z-index:-1;left:50%;bottom:-.24em;translate:-50% 0;font-size:18.5vw;font-weight:900;line-height:1;letter-spacing:-.05em;white-space:nowrap;color:#f5cd00}
 .app .ancho{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .cartel{width:100%;border-radius:32px;box-shadow:0 24px 50px #7a550040}
-.app h2+p{margin:18px 0 28px;max-width:56ch}.app ul{display:grid;gap:18px}.app li{display:flex;gap:16px;align-items:center}.app li i{width:52px;height:52px;border-radius:50%;background:#141414;color:var(--y)}.app h3{font-size:19px;line-height:1.3}
+.app h2+p{margin:18px 0 28px;max-width:56ch}.app ul{display:grid;gap:18px}.app li{display:flex;gap:16px;align-items:center}.app li i{width:52px;height:52px;border-radius:50%;background:#141414;color:var(--y)}.app li svg{width:29px;fill:currentColor;stroke:none}.app li .v{fill:none;stroke:#141414;stroke-width:20;stroke-linecap:round;stroke-linejoin:round}.app h3{font-size:19px;line-height:1.3}
 /* Sucursales */
 .suc{padding-block:clamp(72px,8vw,110px) clamp(56px,7vw,96px)}.suc ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:36px}.suc li{border:1px solid #deded9;border-radius:22px;padding:10px 10px 8px}.suc li>:not(img){margin-inline:8px}.suc img{width:100%;aspect-ratio:1.1;object-fit:cover;border-radius:15px;margin-bottom:14px}.suc h3{font-size:21px;line-height:1.25}.suc li p{color:var(--gris);font-size:16px}.suc li a{display:inline-block;padding:8px 0;color:var(--r);font-weight:700}.suc li a:hover{text-decoration:underline}
 /* Preguntas */
